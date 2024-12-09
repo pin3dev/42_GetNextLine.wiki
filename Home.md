@@ -34,14 +34,15 @@ General | Utilities
 `get_next_line` | `get_next_line_utils`
 
 
-<h3>General Functions</h3>
+### General Functions
 <ul>
 <li>The <code inline="">get_next_line</code> function is the core of this project. It reads a single line from a given file descriptor, returning it as a dynamically allocated string. This function is designed to handle buffers, partial reads, and newlines efficiently. It ensures that subsequent calls continue from where the last read ended, supporting continuous reading from multiple file descriptors simultaneously.</li>
 </ul>
-<h3>Utility Functions</h3>
+
+### Utility Functions
 <ul>
 <li>The utility functions support the operation of <code inline="">get_next_line</code>. These functions perform tasks such as managing buffers, handling memory allocation for dynamic strings, and splitting strings at newline characters. They ensure that <code inline="">get_next_line</code> operates efficiently without memory leaks or errors.</li>
-</ul></body></html>
+</ul>
 
 <p align="center">
 <a href="https://github.com/pin3dev/42_GetNextLine/wiki/GetNextLine">Next ➡️</a>
