@@ -45,5 +45,5 @@ General | Utilities
 </ul>
 
 <p align="center">
-<a href="https://github.com/pin3dev/42_GetNextLine/wiki/GetNextLine">Next ➡️</a>
+<a href="https://github.com/pin3dev/42_GetNextLine/wiki/get_next_line">Next ➡️</a>
 </p>
